@@ -1,0 +1,27 @@
+{
+  "name": "excel-word-batch",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Excel 批次轉 Word 文件生成系統（純本機處理）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "docx": "^9.21.0",
+    "docxtemplater": "^3.72.0",
+    "jszip": "^3.10.2",
+    "pizzip": "^3.3.0",
+    "xlsx": "file:vendor/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
